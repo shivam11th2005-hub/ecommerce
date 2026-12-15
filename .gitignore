@@ -1,0 +1,27 @@
+
+# Compiled Java files
+*.class
+
+# Build folders
+bin/
+out/
+target/
+
+# VS Code settings
+.vscode/
+
+# Eclipse files
+.project
+.classpath
+.settings/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
